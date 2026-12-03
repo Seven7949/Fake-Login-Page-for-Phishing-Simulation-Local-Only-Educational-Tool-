@@ -1,4 +1,8 @@
 # Fake-Login-Page-for-Phishing-Simulation-Local-Only-Educational-Tool-
+
+> ## ⚠️ Responsible use
+> This tool is provided for **education, research, and authorized security testing only**. Use it **only** on systems, networks, and accounts you own or have explicit written permission to test. Unauthorized use may be illegal. You are responsible for complying with all applicable laws; the author assumes no liability for misuse.
+
 You act like you’re Google. But it’s just a sweet little trap to raise awareness about phishing.
 # 🎭 Fake Login Page – Phishing Simulation Tool
 
